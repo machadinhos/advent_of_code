@@ -5,8 +5,6 @@ def load_data() -> list[str]:
     return Path("input_data.txt").read_text().splitlines()
 
 
-
-
 def get_neighbors(x, y, grid):
     neighbors = []
     directions = ((-1, 0), (1, 0), (0, -1), (0, 1))
